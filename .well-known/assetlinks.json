@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.haya_malak.twa",
+        "sha256_cert_fingerprints": ["33:2E:41:B3:28:70:97:98:C4:B2:42:DB:93:83:58:61:F8:D6:2D:E2:10:C7:42:20:2B:81:C0:E4:83:B4:37:8D"]
+      }
+    }]
